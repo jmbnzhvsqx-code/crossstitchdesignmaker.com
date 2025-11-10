@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CROSS STITCH DESIGN MAKER</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffd6eb; /* soft pink */
+      padding: 15px 50px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    header h1 {
+      color: #c94a87;
+      font-size: 32px;
+      letter-spacing: 1px;
+      margin: 0;
+      text-align: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 10px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c94a87;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('images/bg.jpg') center/cover no-repeat;
+      color: #4b2e3d;
+      text-align: center;
+      padding: 160px 20px;
+      background-attachment: fixed;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.4);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    .hero h2 {
+      font-size: 45px;
+      margin-bottom: 15px;
+      color: #a11f61;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 60px 80px;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .about img {
+      width: 450px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-text {
+      flex: 1;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .about-text h2 {
+      color: #a11f61;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    /* Gallery Section */
+    .gallery {
+      text-align: center;
+    }
+
+    .gallery h2 {
+      color: #a11f61;
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery-item {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.04);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .gallery-item p {
+      padding: 15px;
+      color: #555;
+      font-size: 16px;
+    }
+
+    footer {
+      background-color: #a11f61;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about img {
+        width: 100%;
+        max-width: 400px;
+      }
+      section {
+        padding: 40px 20px;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CROSS STITCH DESIGN MAKER</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Beautiful Handcrafted Cross Stitch Designs</h2>
+      <p>Bringing your imagination to life with delicate needlework, modern creativity, and timeless craftsmanship. Whether it’s a portrait, pet, or floral pattern — we turn your memories into art.</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <img src="images/about.jpg" alt="About Cross Stitch">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p><strong>Cross Stitch Design Maker</strong> has been crafting custom cross stitch patterns for over four years. We specialize in personalized designs — from portraits to pets, names, and logos — each one uniquely created with care and precision.</p>
+      <p>Our mission is to help everyone, whether beginner or experienced, enjoy the art of cross stitch with easy-to-follow patterns, color charts, and high-quality thread suggestions.</p>
+      <p>We take pride in our attention to detail and the love we pour into each design. Every piece tells a story — yours. Let us help you turn your ideas into something handmade, heartfelt, and truly yours.</p>
+      <p>✨ Experience the beauty of creativity stitched by hand. ✨</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Our Designs</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/example1.jpg" alt="Floral Cross Stitch">
+        <p><strong>Floral Beauty:</strong> A delicate rose bouquet, stitched with fine color blends to add a warm, elegant charm to any home décor.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/example2.jpg" alt="Portrait Cross Stitch">
+        <p><strong>Custom Portrait:</strong> Capture your loved one’s smile in thread — a timeless, handcrafted keepsake full of emotion and detail.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/example3.jpg" alt="Pet Cross Stitch">
+        <p><strong>Pet Memories:</strong> Our custom pet portraits turn your furry friends into adorable stitched masterpieces full of life and love.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/example4.jpg" alt="Geometric Cross Stitch">
+        <p><strong>Modern Art Stitch:</strong> For those who love a contemporary touch — bold shapes and colors stitched with creativity and passion.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>📧 Email: <a href="mailto:ayesha.gamage1986@gmail.com">ayesha.gamage1986@gmail.com</a></p>
+    <p>📞 WhatsApp: <a href="https://wa.me/94724888087" target="_blank">+94 724888087</a></p>
+    <p>📘 Facebook: <a href="https://facebook.com" target="_blank">Cross Stitch Design Maker</a></p>
+    <p>© 2025 Cross Stitch Design Maker | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
+
+
+
+
